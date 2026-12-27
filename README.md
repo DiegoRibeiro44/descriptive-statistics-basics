@@ -36,7 +36,19 @@ descriptive-statistics-basics/
 
 A base de entrada (`data/raw/descriptive_statistics_tables.xlsx`, aba `Tabela 1.1`) já
 acompanha o projeto e é versionada — não é necessário baixar nada. O script normaliza
-os nomes das colunas automaticamente ao carregar.
+os nomes das colunas ao carregar (de forma idêntica em qualquer sistema e locale) e
+interrompe a execução com uma mensagem clara se faltar alguma coluna esperada.
+
+A base tem 36 linhas. A coluna `Nº de filhos` está vazia em 16 delas, exatamente as dos
+solteiros:
+
+- no `numeric_summary.csv`, os ausentes são **excluídos**, não contados como zero. A média de
+  filhos (1,65) vale, portanto, só para os 20 casados. As colunas `n` e `missing` mostram
+  quantos valores entraram e quantos faltavam;
+- no `numero_filhos_frequency.csv`, os ausentes aparecem na linha `NA` e os percentuais são
+  sobre as 36 linhas.
+
+Variância e desvio padrão são amostrais (denominador n − 1).
 
 ## Como executar
 
