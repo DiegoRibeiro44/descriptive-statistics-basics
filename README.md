@@ -68,3 +68,7 @@ Arquivos gerados em `outputs/`:
 - `estado_civil_frequency.csv`, `grau_instrucao_frequency.csv`, `regiao_procedencia_frequency.csv`, `numero_filhos_frequency.csv` — tabelas de frequência;
 - `numeric_summary.csv` — resumo numérico;
 - `estado_civil_barplot.png`, `idade_histogram.png`, `salario_boxplot.png` — gráficos.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
